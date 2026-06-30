@@ -17,20 +17,7 @@ CHAT_ID        = "1381723850"
 
 # Daftar wallet yang ingin di-track (bisa lebih dari satu)
 WALLETS_TO_TRACK = [
-    "0x6E0baD2c077d699841F1929b45bfb93FAfBEd395",
-    "0x75e7488ac067F07948739BFB550213b47db094bb",
-    "0xd19Dce537125DfB5E76d7131668C4d5E4172B56c",
-    "0xE2e8fa23dDa79231e4bd237321Fd843fD7e9e0a7",
-    "0x150c8A0AfF9cAEFE3ce92658AfA302e0172D1056",
-    "0xB5893a55965A4a01C239f852D93aC47942415231",
-    "0xffa8DB7B38579e6A2D14f9B347a9acE4d044cD54",
-    "0x80952Ba07Edf0B100A3aA724d113A6DE9992d70c",
-    "0x7313e2Be11d843482e7d10fe3b04D2abF72E8839",
-    "0x3Cf3D6318b7FABAe8e2B3D1e851aA60c94445385",
-    "0x8def9f50456c6c4e37fa5d3d57f108ed23992dae",
-    "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-    "Oxe44bd27c9f10fa2189fdb3ab4b4f0e460da29ea8",
-    "0xe44bd27c9f10fa2f89fdb3ab4b4f0e460da29ea8"
+    "0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416",
 ]
 
 # Minimal nilai USD untuk notifikasi trade (0 = semua trade)
